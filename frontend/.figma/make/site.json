@@ -1,0 +1,10 @@
+{
+  "description": "Create stunning and responsive front-end designs effortlessly, tailored for developers and designers seeking to enhance user experience and engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
